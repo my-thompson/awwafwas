@@ -12,8 +12,7 @@ Description: The R code defines a function compile_FWAS that automates the extra
     details like the original FWAS version, filename, compilation timestamp, and compiler's username, while 
     also flagging potential data quality issues like missing scores or negative water losses. Optionally, users 
     can specify a directory and filename to save the compiled data as a new Excel workbook.
-License: `use_mit_license()`, `use_gpl3_license()` or friends to pick a
-    license
+License: MIT + file LICENSE
 Encoding: UTF-8
 Roxygen: list(markdown = TRUE)
 Depends: 
